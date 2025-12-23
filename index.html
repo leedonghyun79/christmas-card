@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merry Christmas!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="snow-container"></div>
+    
+    <div class="main-container">
+        <h1 class="title">Merry Christmas</h1>
+        
+        <div class="scene">
+            <div class="tree">🎄</div>
+            <div class="santa">🎅</div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <h2>Send a Christmas Wish</h2>
+                <textarea id="messageInput" placeholder="Write your warm wishes here..."></textarea>
+                <button id="sendBtn">Send Card 🎁</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for result -->
+    <div id="resultModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <p>💌 Your card has been created!</p>
+            <p id="shareLink"></p>
+            <button id="copyBtn">Copy Link</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
